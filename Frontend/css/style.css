@@ -1,0 +1,646 @@
+
+/* Import the Poppins font from Google Fonts. */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Define the main website colors. */
+:root {
+    --primary: #102b46;
+    --secondary: #164e63;
+    --teal: #16a6a0;
+    --light-bg: #f4f8fb;
+    --white: #ffffff;
+    --text: #263746;
+    --muted: #718096;
+    --border: #e4ebf1;
+}
+
+/* Apply common styles to all elements. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Set the default website appearance. */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+/* Style the navigation bar. */
+.main-navbar {
+    background: var(--primary);
+    padding: 16px 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Style the text-based brand logo. */
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--white);
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* Style the small logo icon. */
+.brand-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--teal);
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+/* Style the small brand subtitle. */
+.brand-logo small {
+    display: block;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #cbd8e5;
+}
+
+/* Remove the default brand link decoration. */
+.brand-logo:hover {
+    color: var(--white);
+}
+
+/* Style the navigation links. */
+.navbar-nav .nav-link {
+    color: #dce7f0;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+/* Highlight navigation links on hover. */
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #51d6cb;
+}
+
+/* Style the student portal navigation button. */
+.btn-nav-login {
+    background: var(--teal);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+}
+
+/* Add hover effect to the navigation button. */
+.btn-nav-login:hover {
+    background: #118b86;
+    color: var(--white);
+}
+
+/* Create the main homepage hero background. */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    padding: 105px 0;
+    background: linear-gradient(135deg, #f4f9fc 0%, #e9f5f5 100%);
+}
+
+/* Style the small hero section label. */
+.hero-tag {
+    display: inline-block;
+    background: #d9f3f0;
+    color: #087c78;
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+/* Style the main homepage heading. */
+.hero-title {
+    color: var(--primary);
+    font-size: clamp(35px, 5vw, 56px);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -1.5px;
+}
+
+/* Highlight the second line of the main heading. */
+.hero-title span {
+    display: block;
+    color: var(--teal);
+}
+
+/* Style the hero description. */
+.hero-description {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Add spacing between hero buttons. */
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Style the main hero button. */
+.btn-primary-custom {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 14px 23px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Add hover effect to the main hero button. */
+.btn-primary-custom:hover {
+    background: var(--teal);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* Style the secondary hero button. */
+.btn-outline-custom {
+    display: inline-block;
+    border: 1px solid #b8cbd5;
+    color: var(--primary);
+    padding: 13px 22px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Add hover effect to the secondary hero button. */
+.btn-outline-custom:hover {
+    border-color: var(--teal);
+    background: var(--white);
+    color: var(--teal);
+}
+
+/* Style the short security note. */
+.hero-note {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* Create the hero illustration area. */
+.hero-visual {
+    position: relative;
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Style the main illustration card. */
+.illustration-card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 365px;
+    padding: 48px 35px;
+    text-align: center;
+    background: var(--white);
+    border-radius: 25px;
+    box-shadow: 0 25px 65px rgba(16, 43, 70, 0.12);
+}
+
+/* Style the illustration icon container. */
+.illustration-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e1f6f3;
+    color: var(--teal);
+    border-radius: 28px;
+    font-size: 48px;
+}
+
+/* Style the illustration card heading. */
+.illustration-card h3 {
+    color: var(--primary);
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Style the illustration card paragraph. */
+.illustration-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* Style the sample portal status. */
+.sample-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    padding: 9px 15px;
+    background: #edf9f6;
+    color: #087c78;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Style the small decorative status dot. */
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #16a6a0;
+    border-radius: 50%;
+}
+
+/* Style the floating decorative icons. */
+.floating-icon {
+    position: absolute;
+    z-index: 2;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--white);
+    color: var(--teal);
+    border-radius: 17px;
+    box-shadow: 0 12px 30px rgba(16, 43, 70, 0.12);
+    font-size: 24px;
+}
+
+/* Position the first floating icon. */
+.floating-icon-one {
+    top: 20px;
+    right: 5px;
+}
+
+/* Position the second floating icon. */
+.floating-icon-two {
+    bottom: 25px;
+    left: 0;
+}
+
+/* Style the features section. */
+.features-section {
+    padding: 95px 0;
+    background: var(--white);
+}
+
+/* Center the features section heading. */
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Style the small section label. */
+.section-label {
+    color: var(--teal);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Style the features section title. */
+.section-heading h2 {
+    margin-top: 12px;
+    color: var(--primary);
+    font-size: 32px;
+    font-weight: 800;
+}
+
+/* Style the features section description. */
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Style each feature card. */
+.feature-card {
+    height: 100%;
+    padding: 35px 28px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    transition: 0.3s;
+}
+
+/* Add a hover effect to feature cards. */
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: #a7e4dd;
+    box-shadow: 0 18px 40px rgba(16, 43, 70, 0.08);
+}
+
+/* Style the feature icon containers. */
+.feature-icon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e3f6f3;
+    color: var(--teal);
+    border-radius: 16px;
+    font-size: 25px;
+}
+
+/* Style the feature card headings. */
+.feature-card h4 {
+    color: var(--primary);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Style the feature card descriptions. */
+.feature-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 0;
+}
+
+/* Style the call-to-action section. */
+.cta-section {
+    padding: 20px 0 90px;
+    background: var(--white);
+}
+
+/* Create the call-to-action card. */
+.cta-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 45px 50px;
+    background: linear-gradient(120deg, #102b46, #17616a);
+    border-radius: 20px;
+    color: var(--white);
+}
+
+/* Style the call-to-action heading. */
+.cta-card h2 {
+    font-size: 27px;
+    font-weight: 700;
+}
+
+/* Style the call-to-action description. */
+.cta-card p {
+    color: #d0e3e8;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* Style the call-to-action button. */
+.cta-button {
+    padding: 13px 22px;
+    border-radius: 9px;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Style the main website footer. */
+.main-footer {
+    padding: 50px 0 15px;
+    background: var(--primary);
+    color: var(--white);
+}
+
+/* Style the footer institute heading. */
+.main-footer h5 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Style the footer description. */
+.main-footer p {
+    color: #b9cbd9;
+    font-size: 12px;
+}
+
+/* Style the footer navigation links. */
+.main-footer a {
+    display: inline-block;
+    margin-left: 18px;
+    color: #dce7f0;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Highlight footer links on hover. */
+.main-footer a:hover {
+    color: #51d6cb;
+}
+
+/* Add a dividing line above the copyright. */
+.footer-bottom {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+/* Remove extra spacing from the copyright text. */
+.footer-bottom p {
+    margin-bottom: 0;
+}
+
+/* Adjust the layout for tablets and smaller screens. */
+@media (max-width: 991px) {
+
+    /* Add spacing around collapsed navigation links. */
+    .navbar-nav {
+        padding-top: 18px;
+    }
+
+    /* Remove desktop spacing from the login button. */
+    .navbar-nav .nav-item.ms-lg-3 {
+        margin-left: 0 !important;
+        margin-top: 12px;
+    }
+
+    /* Reduce hero section padding. */
+    .hero-section {
+        padding: 75px 0;
+    }
+
+    /* Reduce the illustration height. */
+    .hero-visual {
+        min-height: 350px;
+    }
+}
+
+/* Adjust the layout for mobile devices. */
+@media (max-width: 576px) {
+
+    /* Reduce the hero section padding. */
+    .hero-section {
+        padding: 65px 0;
+    }
+
+    /* Adjust the hero heading. */
+    .hero-title {
+        font-size: 36px;
+    }
+
+    /* Make hero buttons fit smaller screens. */
+    .hero-buttons {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    /* Center hero buttons. */
+    .hero-buttons a {
+        text-align: center;
+    }
+
+    /* Reduce the illustration card padding. */
+    .illustration-card {
+        padding: 38px 22px;
+    }
+
+    /* Reduce the features section spacing. */
+    .features-section {
+        padding: 65px 0;
+    }
+
+    /* Adjust the features heading. */
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    /* Stack the call-to-action content vertically. */
+    .cta-card {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 32px 25px;
+    }
+
+    /* Adjust the call-to-action heading. */
+    .cta-card h2 {
+        font-size: 23px;
+    }
+
+    /* Remove the footer link spacing. */
+    .main-footer a {
+        margin: 0 12px 0 0;
+    }
+}
+/* Prevent dashboard content from overlapping */
+.dashboard-section {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.dashboard-section button {
+    margin-top: 15px;
+}
+
+.dashboard-section p,
+.dashboard-section h1,
+.dashboard-section h2,
+.dashboard-section h3 {
+    line-height: 1.6;
+}
+/* Fix spacing between complaint form and complaint history */
+.dashboard-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto !important;
+    min-height: 0;
+    margin-bottom: 30px;
+    overflow: visible;
+}
+
+.dashboard-card .row {
+    row-gap: 16px;
+}
+
+.dashboard-card .btn-teal {
+    position: relative;
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.dashboard-card h4 {
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.dashboard-card p {
+    line-height: 1.7;
+}
+
+/* Dashboard and About page styles (kept in this external stylesheet). */
+body:has(.dashboard-container) { background-color: #f0fafa; }
+.dashboard-navbar, .about-navbar { background-color: #062f46; }
+.dashboard-container { padding: 45px 0 60px; }
+.dashboard-heading { color: #102b46; font-weight: 800; }
+.dashboard-card { background: #fff; border-radius: 18px; padding: 28px; box-shadow: 0 8px 25px rgba(16,43,70,.06); }
+.dashboard-card h4 { color: #102b46; font-weight: 700; }
+.dashboard-icon { width:50px; height:50px; border-radius:14px; background:#ddf8f5; color:#079f98; display:flex; align-items:center; justify-content:center; font-size:23px; }
+.dashboard-section { margin-top:30px; }
+.dashboard-view { display:none; }
+.status-badge { display:inline-block; padding:6px 12px; border-radius:20px; background:#fff3cd; color:#856404; font-size:13px; font-weight:600; }
+.table-responsive { border-radius:12px; }
+.form-label { color:#334155; font-weight:600; }
+.form-control, .form-select { padding:12px; border-radius:10px; border:1px solid #dbe5eb; }
+.form-control:focus, .form-select:focus { border-color:#0aa69e; box-shadow:0 0 0 .2rem rgba(10,166,158,.12); }
+.btn-teal { background:#0aa69e; color:#fff; border:0; padding:12px 22px; border-radius:10px; font-weight:600; }
+.btn-teal:hover { background:#07877f; color:#fff; }
+.brand-icon-bg { background:#0aa69e; }
+.brand-subtitle { letter-spacing:2px; }
+.dashboard-eyebrow { color:#0aa69e; letter-spacing:2px; }
+.security-note { background:#e9f8f6; }
+.security-note-icon { color:#079f98; }
+.site-footer { background:#062f46; }
+.about-page { background:#f0fafa; min-height:100vh; padding:70px 0; }
+.about-hero { background:#fff; border-radius:22px; padding:45px; box-shadow:0 10px 35px rgba(16,43,70,.08); }
+.section-label { color:#079f98; font-weight:700; letter-spacing:2px; text-transform:uppercase; font-size:13px; }
+.about-heading { color:#102b46; font-weight:800; font-size:42px; }
+.teal-text { color:#0aa69e; }
+.about-card { background:#fff; border-radius:18px; padding:28px; height:100%; box-shadow:0 8px 25px rgba(16,43,70,.06); }
+.about-icon { width:55px; height:55px; display:flex; align-items:center; justify-content:center; background:#ddf8f5; color:#079f98; border-radius:15px; font-size:25px; margin-bottom:18px; }
+.about-card h4 { color:#102b46; font-weight:700; }
+.about-card p, .about-description { color:#64748b; line-height:1.8; }
+.contact-section { background:#062f46; color:#fff; border-radius:22px; padding:40px; }
+.contact-section p { color:#d6e7ed; }
+.contact-eyebrow { color:#65e2d8; }
+@media (max-width:768px) { .dashboard-container{padding-top:25px;} .dashboard-card{padding:20px;} .about-page{padding:35px 0;} .about-hero{padding:25px;} .about-heading{font-size:32px;} .contact-section{padding:28px;} }
+
+.admin-action-cell { min-width: 240px; }
+.admin-action-cell .form-control, .admin-action-cell .form-select { padding: 8px; }
+.site-logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin-right: 10px;
+    vertical-align: middle;
+}
